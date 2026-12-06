@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Topstep Gold Futures (GC/MGC) vs. Forex Prop XAUUSD (2026): Drawdown, Tick Math & Fees](https://www.klevai.co.uk/blog/topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026?utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-topstep-vs-forex-prop-firms-gold-f-41aae5cc.pdf](https://www.klevai.co.uk/decks/klevai-deck-topstep-vs-forex-prop-firms-gold-f-41aae5cc.pdf)
+- **Study:** [What Is a Gambling Rule at a Prop Firm?: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-what-is-a-gambling-rule-at-a-prop-daade527.pdf](https://www.klevai.co.uk/decks/klevai-deck-what-is-a-gambling-rule-at-a-prop-daade527.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=topstep-vs-forex-prop-firms-gold-futures-gc-vs-xauusd-2026)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=what-is-a-gambling-rule-at-a-prop-firm-xauusd-prop-impact)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
