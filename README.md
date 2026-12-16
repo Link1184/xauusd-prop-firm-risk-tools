@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Prop Firm Rule Changes 2026: Live Tracker of Every Update: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/prop-firm-rule-changes-2026-live-tracker-of-every-update-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-prop-firm-rule-changes-2026-live-t-a4e6b00c.pdf](https://www.klevai.co.uk/decks/klevai-deck-prop-firm-rule-changes-2026-live-t-a4e6b00c.pdf)
+- **Study:** [MyFundedFutures Signature Explained: Rules, Sizing and Pay: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/myfundedfutures-signature-explained-rules-sizing-and-payouts-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-myfundedfutures-signature-explaine-d3c5e44b.pdf](https://www.klevai.co.uk/decks/klevai-deck-myfundedfutures-signature-explaine-d3c5e44b.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-2026-live-tracker-of-every-update-xau)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=myfundedfutures-signature-explained-rules-sizing-and-payouts)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
