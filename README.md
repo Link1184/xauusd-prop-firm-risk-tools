@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [AI Builds Prop Firm Ready EAs for MT4 & MT5 in Minutes (Fr: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to-start-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-ai-builds-prop-firm-ready-eas-for-e52df823.pdf](https://www.klevai.co.uk/decks/klevai-deck-ai-builds-prop-firm-ready-eas-for-e52df823.pdf)
+- **Study:** [Vahti Prop Firm Rule Guard for MetaTrader 5: what it does: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-vahti-prop-firm-rule-guard-for-met-13526967.pdf](https://www.klevai.co.uk/decks/klevai-deck-vahti-prop-firm-rule-guard-for-met-13526967.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=ai-builds-prop-firm-ready-eas-for-mt4-mt5-in-minutes-free-to)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=vahti-prop-firm-rule-guard-for-metatrader-5-what-it-does-xau)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
