@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Prop Firm Rule Changes: Latest Updates by Firm: 2026 XAUUSD Prop Risk Impact](https://www.klevai.co.uk/blog/prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-impact?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-prop-firm-rule-changes-latest-upda-d585cdee.pdf](https://www.klevai.co.uk/decks/klevai-deck-prop-firm-rule-changes-latest-upda-d585cdee.pdf)
+- **Study:** [Windows VPS vs. Local Residential PC for MT5 Prop Firms (2026): IP Rules, Uptime & Latency](https://www.klevai.co.uk/blog/windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-windows-vps-vs-local-pc-zero-ea-mt-7702036a.pdf](https://www.klevai.co.uk/decks/klevai-deck-windows-vps-vs-local-pc-zero-ea-mt-7702036a.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-rule-changes-latest-updates-by-firm-xauusd-prop-im)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
