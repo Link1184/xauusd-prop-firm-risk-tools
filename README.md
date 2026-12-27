@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Windows VPS vs. Local Residential PC for MT5 Prop Firms (2026): IP Rules, Uptime & Latency](https://www.klevai.co.uk/blog/windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-windows-vps-vs-local-pc-zero-ea-mt-7702036a.pdf](https://www.klevai.co.uk/decks/klevai-deck-windows-vps-vs-local-pc-zero-ea-mt-7702036a.pdf)
+- **Study:** [Raw ECN Spread vs. Zero-Commission XAUUSD Prop Accounts (2026 Break-Even Cost Math)](https://www.klevai.co.uk/blog/raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers?utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-raw-ecn-spread-vs-zero-commission-dcec53e4.pdf](https://www.klevai.co.uk/decks/klevai-deck-raw-ecn-spread-vs-zero-commission-dcec53e4.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=windows-vps-vs-local-pc-zero-ea-mt5-prop-firm-setup-2026)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=raw-ecn-spread-vs-zero-commission-xauusd-prop-firm-brokers)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
