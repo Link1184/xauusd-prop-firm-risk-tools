@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Equal-Dollar Risk Lot Sizing Table for XAUUSD, EURUSD & GBPUSD ($25K to $400K Prop Accounts)](https://www.klevai.co.uk/blog/equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm-table?utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-equal-dollar-risk-lot-sizing-xauus-ef763598.pdf](https://www.klevai.co.uk/decks/klevai-deck-equal-dollar-risk-lot-sizing-xauus-ef763598.pdf)
+- **Study:** [Prop Firm 5-Minute Minimum Hold Rule (2026): How KlevAi's Global 6-Minute Hold & Cooldown Protects Payouts](https://www.klevai.co.uk/blog/prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-guide?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-prop-firm-5-minute-minimum-hold-ru-4334162a.pdf](https://www.klevai.co.uk/decks/klevai-deck-prop-firm-5-minute-minimum-hold-ru-4334162a.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=equal-dollar-risk-lot-sizing-xauusd-eurusd-gbpusd-prop-firm)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
