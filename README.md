@@ -16,16 +16,16 @@ size_categories:
 
 # KlevAi 2026 Spot Gold (XAUUSD) & Prop Firm Execution Benchmarks
 
-Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)).
+Open-access (`CC-BY-4.0`) empirical reference dataset maintained by **KlevAi Quant Desk** ([https://www.klevai.co.uk](https://www.klevai.co.uk?utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)).
 
-[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
+[![KlevAi $100K FTMO XAUUSD Risk Scorecard](https://www.klevai.co.uk/og/scorecard.jpg?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)](https://www.klevai.co.uk/tools?firm=ftmo&bal=100000&risk=0.5&sl=120&utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)
 
 ## Latest Quantitative Study Indexed
-- **Study:** [Prop Firm 5-Minute Minimum Hold Rule (2026): How KlevAi's Global 6-Minute Hold & Cooldown Protects Payouts](https://www.klevai.co.uk/blog/prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-guide?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
-- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-prop-firm-5-minute-minimum-hold-ru-4334162a.pdf](https://www.klevai.co.uk/decks/klevai-deck-prop-firm-5-minute-minimum-hold-ru-4334162a.pdf)
+- **Study:** [Why XAUUSD, EURUSD & GBPUSD Beat Gold-Only Trading on Prop Firms (2026 Backtest Study)](https://www.klevai.co.uk/blog/why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-prop-firms?utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)
+- **7-Slide Executive PDF Deck:** [https://www.klevai.co.uk/decks/klevai-deck-why-xauusd-eurusd-gbpusd-3-pair-co-be31a49e.pdf](https://www.klevai.co.uk/decks/klevai-deck-why-xauusd-eurusd-gbpusd-3-pair-co-be31a49e.pdf)
 - **Audio Briefing Podcast RSS:** [https://www.klevai.co.uk/podcast.xml](https://www.klevai.co.uk/podcast.xml)
-- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
-- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=prop-firm-5-minute-minimum-hold-rule-6-minute-compliance-gui)
+- **Interactive 66-Pair Prop Firm Comparison Matrix:** [https://www.klevai.co.uk/compare](https://www.klevai.co.uk/compare?utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)
+- **Free XAUUSD Lot-Size & Drawdown Calculator:** [https://www.klevai.co.uk/tools](https://www.klevai.co.uk/tools?utm_source=github&utm_medium=ampcast&utm_campaign=why-xauusd-eurusd-gbpusd-3-pair-core-trio-beats-gold-only-pr)
 
 ## Dataset Schema (`data/prop_firm_xauusd_benchmarks.csv`)
 - `firm_slug` / `firm_name`: Evaluated MetaTrader 5 proprietary trading firm
